@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #fffefe;
+}
+
+.container {
+    height: 30%;
+    width: 100%;
+    background-color: #1A2434;
+    color: white;
+    text-align: center;
+    padding: 70px;
+}
+
+.cont {
+    height: 30%;
+    width: 68%;
+    background-color: #f7f3f3;
+    text-align: center;
+    margin: 30px auto;
+    border-radius: 20px;
+    padding: 40px;
+}
+
+.cont h2 {
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.edu {
+    background-color: #CADEEC;
+    text-align: center;
+    margin: 30px auto;
+    border-radius: 20px;
+    padding: 40px;
+    height: 30%;
+    width: 68%;
+}
+
+.edd {
+    background-color: #ffffff;
+    width: 58%;
+    margin-top: 20px;
+    border-radius: 2px;
+    padding: 8px;
+    margin-left: 180px;
+}
+
+.skills {
+    margin: 30px auto;
+    border-radius: 20px;
+    padding: 40px;
+    height: 50%;
+    width: 68%;
+    background-color: #FEF1BF;
+    text-align: center;
+}
+
+.skill {
+    background-color: #ffffff;
+    width: 58%;
+    margin-top: 20px;
+    border-radius: 2px;
+    padding: 8px;
+    margin-left: 180px;
+}
+
+.projects {
+    background-color: #D2CEE3;
+    margin: 30px auto;
+    border-radius: 20px;
+    padding: 40px;
+    height: 50%;
+    width: 68%;
+    text-align: center;
+}
+
+.project {
+    background-color: #ffffff;
+    width: 58%;
+    margin-top: 20px;
+    border-radius: 2px;
+    padding: 8px;
+    margin-left: 180px;
+}
+
+.contact {
+    background-color: #D4F8DF;
+    margin: 30px auto;
+    border-radius: 20px;
+    padding: 40px;
+    height: 40%;
+    width: 68%;
+    text-align: center;
+}
+
+.cm {
+    background-color: #ffffff;
+    width: 58%;
+    margin-top: 20px;
+    border-radius: 2px;
+    padding: 8px;
+    margin-left: 180px;
+}
+
+.footer {
+    background-color: #1A2434;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    font-size: 15px;
+}
